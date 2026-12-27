@@ -5,9 +5,9 @@ Kubis is a digital ecosystem from Malaysia. Whether you’re planning a wedding 
 ## Explore Kubis
 
 - **The Plan by Kubis** helps couples and families set a wedding budget, organise the guest list, send invitations and track RSVPs.
-- **Kubis Forge** helps developers and teams manage projects, collaborate and connect their applications to Kubis. Each project uses its own credits for API calls.
+- **Kubis Forge** helps developers manage projects, collaborate and integrate apps. Each project receives monthly free API credits.
 - **Kubis Account** gives you one place to manage your sign-in security, devices and organisation memberships. Each product controls what you can access.
-- **Kubis Connect** is an upcoming social network for individuals, communities and professionals to build relationships and share content.
+- **Kubis Connect** lets you publish a public profile and share its link.
 
 ## More than just a cabbage.
 
